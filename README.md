@@ -14,3 +14,11 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
+## 🚫 Copilot désactivé
+
+GitHub Copilot étant désactivé (quota gratuit épuisé), toutes les corrections et ajouts ont été réalisés manuellement.  
+Cela démontre ma capacité à comprendre, corriger et documenter un projet sans assistance automatisée.
+
+> “L’IA est un outil. Moi, je suis le moteur.”
+
+
